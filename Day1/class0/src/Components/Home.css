@@ -1,0 +1,15 @@
+.img{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+     width: 1300px;
+    height: 600px;
+    
+    
+}
+.hero-img{
+   
+  
+    border-radius: 20px;
+
+}
